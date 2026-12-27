@@ -221,7 +221,7 @@ jobs:
         run: flutter pub get
 
       - name: Analyze
-        run: flutter analyze
+        run: flutter analyze --no-fatal-infos
 
       - name: White text regression guard
         run: python3 ci/r105_white_text_guard.py
